@@ -3,9 +3,17 @@ Welcome to the Learnolotl wiki!
 
 # Description
 <a name="description"></a>
+
+## One Line Description
+Read the front of a card, press a button, see the (corresponding) back of the card.
+
 Learnolotl is a free flashcard application that lets you read and create cards with a potentially endless number of sides.
 [Online Demo](https://cflinchbaugh.github.io/Learnolotl/)
 <br/>
+
+## Details, Details
+Learnolotl is a free flashcard application that lets you read and create cards with a potentially endless number of sides.
+
 Whether you use cards someone else made or create your own, Learnolotl is for studying anything and everything, just like writing out traditional flash cards, but better because of two key reasons:<br/>
 
 1. Learnolotl Cards Can Hold *Infinite* Answers
@@ -14,8 +22,5 @@ Whether you use cards someone else made or create your own, Learnolotl is for st
 2. Learnolotl Cards Can Be Shared With Anyone
    + Learnolotl Cards are easy to create in the app and can be downloaded for easy sharing!  Because they're just files, a quick copy/paste lets you share your study materials with an entire class- no more trips to a photocopier!
 
-# TL;DR
-Learnolotl is the *last flashcard application you'll ever need.*<br/>
-<a href="https://cflinchbaugh.github.io/Learnolotl/">Online Demo</a><br/>
 
 <a href="#top">Back to Top</a>
