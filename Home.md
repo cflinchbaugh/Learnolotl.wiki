@@ -7,9 +7,7 @@ Welcome to the Learnolotl wiki!
 ## One Line Description
 Read the front of a card, press a button, see the (corresponding) back of the card.
 
-Learnolotl is a free flashcard application that lets you read and create cards with a potentially endless number of sides.
 [Online Demo](https://cflinchbaugh.github.io/Learnolotl/)
-<br/>
 
 ## Details, Details
 Learnolotl is a free flashcard application that lets you read and create cards with a potentially endless number of sides.
