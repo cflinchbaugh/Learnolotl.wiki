@@ -1,15 +1,23 @@
+<a name="top"></a>
 ## Table of Contents
+[Name](#name)<br/>
+[Motivation](#motivation)<br/>
 [Status](#status)<br/>
 [Features](#features)<br/>
-[Motivation](#motivation)<br/>
 [Technologies](#technologies)<br/>
 [License](#license)<br/>
 
-## Status
+# Name
+<a name="name"></a>
+The name "Learnolotl" is a play on Learn-a-lot and Axolotl, the intended mascot of the program.
+
+An [axolotl](https://en.wikipedia.org/wiki/Axolotl) was chosen in part because of their regeneration abilities loosely representing restoring lost knowledge and because they're simply [adorable](https://www.google.com/search?q=axolotl&rlz=1C1CHBF_enUS698US698&source=lnms&tbm=isch&sa=X&ved=0ahUKEwivp5v6_P_dAhXtxlkKHe7jB2kQ_AUIDigB&biw=1130&bih=928).<br/><br/>
+
+# Status
 <a name="status"></a>
 Current Version: BETA
 
-## Feature Status
+# Feature Status
 <a name="features"></a>
 
 1a. Learn
@@ -28,13 +36,13 @@ Current Version: BETA
 3. About
     + {No Features Slated}
 
-## Motivation
+# Motivation
 <a name="motivation"></a>
 
 A passion project built to assist with my own study of the Japanese language (but designed to be flexible and practical for several learning use-cases) and provide a project to learn new tech.
 
 
-## Technologies
+# Technologies
 <a name="technologies"></a>
 
 + <a href="https://github.com/facebook/react">React</a>
@@ -44,10 +52,13 @@ A passion project built to assist with my own study of the Japanese language (bu
 + <a href="https://github.com/styled-components/styled-components">Styled Components</a>
 + <a href="https://github.com/facebook/jest">Jest</a>
 
-## License
+# License
 <a name="license"></a>
 Apache License 2.0
 
 Quick Summary: You can do what you like with the software, as long as you include the required notices. This permissive license contains a patent license from the contributors of the code.
 <br/>
 <a href="https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)">Apache License Explained</a>
+
+<br/>
+<a href="#top">Back to Top</a>
