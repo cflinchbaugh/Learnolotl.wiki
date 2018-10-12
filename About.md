@@ -1,3 +1,26 @@
+## Status
+<a name="status"></a>
+Current Version: BETA
+
+## Feature Status
+<a name="features"></a>
+
+1a. Learn
+    + Upload Files
+    + Default Data
+
+1b. Learn/Flashcards
+    + Default Displayed Option
+    + Reveal Option
+    + Hide Previously Reveal Option
+    + Navigate Between Flashcards
+
+2. Build
+    + Export JSON
+    
+3. About
+    + {No Features Slated}
+
 ## Motivation
 <a name="motivation"></a>
 
