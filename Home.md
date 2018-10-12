@@ -1,6 +1,6 @@
 Welcome to the Learnolotl wiki!
 
-## Description
+# Description
 <a name="description"></a>
 Learnolotl is the *last flashcard application you'll ever need.*<br/>
 <br/>
@@ -12,6 +12,6 @@ Whether you use cards someone else made or create your own, Learnolotl is for st
 2. Learnolotl Cards Can Be Shared With Anyone
    + Learnolotl Cards are easy to create in the app and can be downloaded for easy sharing!  Because they're just files, a quick copy/paste lets you share your study materials with an entire class- no more trips to a photocopier!
 
-## TL;DR
+# TL;DR
 Learnolotl is the *last flashcard application you'll ever need.*<br/>
 <a href="https://cflinchbaugh.github.io/Learnolotl/">Online Demo</a><br/>
