@@ -1,3 +1,4 @@
+<a name="top"></a>
 Welcome to the Learnolotl wiki!
 
 # Description
@@ -16,3 +17,5 @@ Whether you use cards someone else made or create your own, Learnolotl is for st
 # TL;DR
 Learnolotl is the *last flashcard application you'll ever need.*<br/>
 <a href="https://cflinchbaugh.github.io/Learnolotl/">Online Demo</a><br/>
+
+<a href="#top">Back to Top</a>
