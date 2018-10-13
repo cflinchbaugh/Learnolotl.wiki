@@ -1,3 +1,9 @@
+# Core Value
+The most readable code.
+
+## Core Value Explored
+The code is expected to perform well, but performance is not the primary focus.  It should be maintainable above all else, this means any mid-level JavaScript developer should be able to digest any portion of the codebase and confidently interpret and/or alter it without fear.
+
 # Code Conventions
 * Variables are expected to be ES6+ in nature: `let` or `const`, not `var`
 * camelCased function names
