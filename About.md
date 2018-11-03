@@ -15,7 +15,7 @@ An [axolotl](https://en.wikipedia.org/wiki/Axolotl) was chosen in part because o
 
 # Status
 <a name="status"></a>
-Current Version: BETA
+Current Version: v1.0.0
 
 # Feature Status
 <a name="features"></a>
